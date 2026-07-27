@@ -1,0 +1,421 @@
+exception_id,detected_date,rule_name,severity,status,owner_team,estimated_rows_affected
+DQ00001,2026-04-12,Outcome feed: duplicate member month,medium,resolved,Analytics,62
+DQ00002,2026-03-23,Enrollment feed: missing employer segment,high,resolved,Operations,45
+DQ00003,2026-06-19,Intake feed: invalid status,medium,resolved,Operations,33
+DQ00004,2026-04-28,Outcome feed: missing active flag,high,open,Analytics,8
+DQ00005,2026-01-26,Intake feed: invalid status,medium,resolved,Operations,100
+DQ00006,2026-02-09,Enrollment feed: missing employer segment,high,resolved,Data engineering,113
+DQ00007,2026-06-07,Outcome feed: missing active flag,high,open,Analytics,89
+DQ00008,2026-06-07,Outcome feed: missing active flag,high,open,Operations,88
+DQ00009,2026-06-29,Intake feed: invalid status,medium,resolved,Operations,102
+DQ00010,2026-05-31,Intake feed: invalid status,medium,resolved,Analytics,33
+DQ00011,2026-04-22,Intake feed: invalid status,medium,resolved,Data engineering,47
+DQ00012,2026-01-07,Outcome feed: missing active flag,high,open,Analytics,43
+DQ00013,2026-02-20,Outcome feed: missing active flag,high,resolved,Data engineering,93
+DQ00014,2026-06-13,Outcome feed: duplicate member month,medium,resolved,Data engineering,25
+DQ00015,2026-05-21,Refresh metadata: missing completion timestamp,low,resolved,Data engineering,70
+DQ00016,2026-01-18,Outcome feed: duplicate member month,medium,resolved,Data engineering,25
+DQ00017,2026-04-09,Outcome feed: missing active flag,high,resolved,Analytics,117
+DQ00018,2026-03-12,Intake feed: invalid status,medium,open,Data engineering,83
+DQ00019,2026-01-20,Enrollment feed: missing employer segment,high,resolved,Operations,14
+DQ00020,2026-01-02,Enrollment feed: missing employer segment,high,open,Analytics,123
+DQ00021,2026-01-18,Enrollment feed: missing employer segment,high,resolved,Analytics,92
+DQ00022,2026-05-12,Enrollment feed: missing employer segment,high,open,Data engineering,51
+DQ00023,2026-06-03,Refresh metadata: missing completion timestamp,low,resolved,Data engineering,85
+DQ00024,2026-02-28,Intake feed: invalid status,medium,resolved,Data engineering,60
+DQ00025,2026-05-24,Intake feed: invalid status,medium,open,Analytics,116
+DQ00026,2026-02-23,Outcome feed: duplicate member month,medium,resolved,Operations,34
+DQ00027,2026-06-25,Outcome feed: missing active flag,high,open,Analytics,25
+DQ00028,2026-05-05,Enrollment feed: missing employer segment,high,open,Operations,8
+DQ00029,2026-06-02,Intake feed: invalid status,medium,open,Data engineering,106
+DQ00030,2026-05-15,Enrollment feed: missing employer segment,high,resolved,Operations,97
+DQ00031,2026-01-09,Enrollment feed: missing employer segment,high,open,Operations,13
+DQ00032,2026-06-07,Outcome feed: duplicate member month,medium,resolved,Data engineering,94
+DQ00033,2026-05-27,Enrollment feed: missing employer segment,high,resolved,Analytics,9
+DQ00034,2026-02-22,Outcome feed: missing active flag,high,open,Operations,112
+DQ00035,2026-02-21,Enrollment feed: missing employer segment,high,resolved,Analytics,105
+DQ00036,2026-04-09,Enrollment feed: missing employer segment,high,open,Analytics,42
+DQ00037,2026-02-15,Intake feed: invalid status,medium,resolved,Data engineering,53
+DQ00038,2026-03-05,Enrollment feed: missing employer segment,high,resolved,Analytics,129
+DQ00039,2026-02-24,Refresh metadata: missing completion timestamp,low,open,Data engineering,109
+DQ00040,2026-06-04,Enrollment feed: missing employer segment,high,open,Analytics,31
+DQ00041,2026-06-03,Outcome feed: missing active flag,high,resolved,Data engineering,128
+DQ00042,2026-02-20,Enrollment feed: missing employer segment,high,resolved,Operations,101
+DQ00043,2026-03-04,Refresh metadata: missing completion timestamp,low,resolved,Analytics,99
+DQ00044,2026-04-14,Enrollment feed: missing employer segment,high,resolved,Analytics,47
+DQ00045,2026-06-17,Outcome feed: missing active flag,high,open,Operations,22
+DQ00046,2026-03-05,Refresh metadata: missing completion timestamp,low,resolved,Operations,102
+DQ00047,2026-03-07,Refresh metadata: missing completion timestamp,low,resolved,Data engineering,42
+DQ00048,2026-01-01,Outcome feed: missing active flag,high,open,Operations,37
+DQ00049,2026-05-10,Outcome feed: missing active flag,high,resolved,Operations,75
+DQ00050,2026-02-16,Enrollment feed: missing employer segment,high,open,Data engineering,117
+DQ00051,2026-05-15,Outcome feed: duplicate member month,medium,open,Data engineering,66
+DQ00052,2026-04-08,Refresh metadata: missing completion timestamp,low,resolved,Operations,72
+DQ00053,2026-05-28,Outcome feed: missing active flag,high,open,Analytics,104
+DQ00054,2026-02-21,Enrollment feed: missing employer segment,high,open,Operations,80
+DQ00055,2026-04-21,Enrollment feed: missing employer segment,high,resolved,Data engineering,48
+DQ00056,2026-02-16,Enrollment feed: missing employer segment,high,resolved,Analytics,68
+DQ00057,2026-01-23,Outcome feed: missing active flag,high,open,Analytics,21
+DQ00058,2026-05-08,Outcome feed: duplicate member month,medium,open,Data engineering,70
+DQ00059,2026-06-22,Outcome feed: duplicate member month,medium,open,Data engineering,36
+DQ00060,2026-01-28,Outcome feed: missing active flag,high,open,Data engineering,41
+DQ00061,2026-02-16,Intake feed: invalid status,medium,resolved,Operations,105
+DQ00062,2026-03-14,Enrollment feed: missing employer segment,high,open,Analytics,28
+DQ00063,2026-02-28,Outcome feed: missing active flag,high,resolved,Analytics,119
+DQ00064,2026-02-22,Enrollment feed: missing employer segment,high,open,Analytics,18
+DQ00065,2026-05-29,Enrollment feed: missing employer segment,high,open,Analytics,66
+DQ00066,2026-04-22,Outcome feed: missing active flag,high,resolved,Data engineering,100
+DQ00067,2026-01-14,Intake feed: invalid status,medium,open,Operations,70
+DQ00068,2026-05-18,Intake feed: invalid status,medium,resolved,Data engineering,72
+DQ00069,2026-01-30,Enrollment feed: missing employer segment,high,resolved,Operations,128
+DQ00070,2026-06-22,Outcome feed: duplicate member month,medium,open,Operations,75
+DQ00071,2026-03-30,Outcome feed: missing active flag,high,open,Analytics,110
+DQ00072,2026-01-02,Enrollment feed: missing employer segment,high,resolved,Operations,61
+DQ00073,2026-04-28,Refresh metadata: missing completion timestamp,low,resolved,Analytics,101
+DQ00074,2026-05-05,Outcome feed: duplicate member month,medium,open,Data engineering,20
+DQ00075,2026-01-04,Outcome feed: duplicate member month,medium,resolved,Analytics,24
+DQ00076,2026-06-03,Refresh metadata: missing completion timestamp,low,open,Operations,88
+DQ00077,2026-06-15,Enrollment feed: missing employer segment,high,resolved,Operations,79
+DQ00078,2026-01-02,Enrollment feed: missing employer segment,high,resolved,Analytics,9
+DQ00079,2026-05-01,Enrollment feed: missing employer segment,high,resolved,Operations,19
+DQ00080,2026-01-18,Refresh metadata: missing completion timestamp,low,resolved,Analytics,127
+DQ00081,2026-01-20,Refresh metadata: missing completion timestamp,low,resolved,Data engineering,87
+DQ00082,2026-02-22,Outcome feed: missing active flag,high,resolved,Operations,23
+DQ00083,2026-04-13,Refresh metadata: missing completion timestamp,low,resolved,Data engineering,101
+DQ00084,2026-04-25,Intake feed: invalid status,medium,resolved,Operations,16
+DQ00085,2026-05-11,Enrollment feed: missing employer segment,high,open,Operations,105
+DQ00086,2026-05-26,Enrollment feed: missing employer segment,high,open,Operations,69
+DQ00087,2026-02-05,Outcome feed: missing active flag,high,resolved,Analytics,40
+DQ00088,2026-04-17,Enrollment feed: missing employer segment,high,resolved,Operations,18
+DQ00089,2026-01-12,Outcome feed: missing active flag,high,open,Operations,117
+DQ00090,2026-04-16,Outcome feed: missing active flag,high,open,Operations,54
+DQ00091,2026-03-14,Outcome feed: missing active flag,high,resolved,Operations,58
+DQ00092,2026-03-09,Refresh metadata: missing completion timestamp,low,resolved,Data engineering,81
+DQ00093,2026-03-04,Refresh metadata: missing completion timestamp,low,resolved,Data engineering,84
+DQ00094,2026-02-14,Enrollment feed: missing employer segment,high,resolved,Operations,31
+DQ00095,2026-01-28,Refresh metadata: missing completion timestamp,low,resolved,Analytics,76
+DQ00096,2026-02-20,Enrollment feed: missing employer segment,high,resolved,Analytics,87
+DQ00097,2026-01-20,Intake feed: invalid status,medium,resolved,Analytics,11
+DQ00098,2026-03-03,Enrollment feed: missing employer segment,high,open,Data engineering,82
+DQ00099,2026-02-05,Enrollment feed: missing employer segment,high,resolved,Data engineering,32
+DQ00100,2026-06-20,Enrollment feed: missing employer segment,high,open,Analytics,120
+DQ00101,2026-03-18,Intake feed: invalid status,medium,resolved,Analytics,97
+DQ00102,2026-02-23,Enrollment feed: missing employer segment,high,resolved,Analytics,28
+DQ00103,2026-01-26,Outcome feed: duplicate member month,medium,open,Operations,96
+DQ00104,2026-03-07,Outcome feed: duplicate member month,medium,resolved,Operations,27
+DQ00105,2026-04-07,Intake feed: invalid status,medium,resolved,Analytics,123
+DQ00106,2026-03-27,Enrollment feed: missing employer segment,high,resolved,Data engineering,113
+DQ00107,2026-01-20,Enrollment feed: missing employer segment,high,resolved,Data engineering,99
+DQ00108,2026-06-09,Intake feed: invalid status,medium,resolved,Data engineering,17
+DQ00109,2026-06-15,Enrollment feed: missing employer segment,high,open,Data engineering,108
+DQ00110,2026-05-02,Intake feed: invalid status,medium,resolved,Operations,33
+DQ00111,2026-03-27,Enrollment feed: missing employer segment,high,open,Operations,37
+DQ00112,2026-03-10,Outcome feed: missing active flag,high,resolved,Data engineering,20
+DQ00113,2026-06-13,Intake feed: invalid status,medium,resolved,Analytics,28
+DQ00114,2026-01-17,Outcome feed: missing active flag,high,resolved,Analytics,90
+DQ00115,2026-05-18,Enrollment feed: missing employer segment,high,resolved,Operations,33
+DQ00116,2026-05-20,Enrollment feed: missing employer segment,high,open,Analytics,44
+DQ00117,2026-04-21,Outcome feed: missing active flag,high,resolved,Analytics,80
+DQ00118,2026-02-07,Enrollment feed: missing employer segment,high,resolved,Data engineering,93
+DQ00119,2026-02-21,Intake feed: invalid status,medium,resolved,Operations,121
+DQ00120,2026-02-24,Refresh metadata: missing completion timestamp,low,resolved,Data engineering,18
+DQ00121,2026-05-14,Enrollment feed: missing employer segment,high,resolved,Analytics,57
+DQ00122,2026-05-03,Enrollment feed: missing employer segment,high,resolved,Analytics,122
+DQ00123,2026-02-09,Outcome feed: missing active flag,high,resolved,Operations,110
+DQ00124,2026-06-29,Outcome feed: missing active flag,high,open,Analytics,26
+DQ00125,2026-06-18,Refresh metadata: missing completion timestamp,low,resolved,Operations,55
+DQ00126,2026-02-07,Intake feed: invalid status,medium,resolved,Data engineering,10
+DQ00127,2026-04-16,Refresh metadata: missing completion timestamp,low,resolved,Operations,113
+DQ00128,2026-03-27,Intake feed: invalid status,medium,open,Operations,122
+DQ00129,2026-03-19,Enrollment feed: missing employer segment,high,resolved,Data engineering,36
+DQ00130,2026-02-17,Enrollment feed: missing employer segment,high,resolved,Data engineering,25
+DQ00131,2026-04-06,Enrollment feed: missing employer segment,high,resolved,Analytics,115
+DQ00132,2026-03-21,Refresh metadata: missing completion timestamp,low,resolved,Operations,14
+DQ00133,2026-01-29,Enrollment feed: missing employer segment,high,resolved,Analytics,62
+DQ00134,2026-03-04,Outcome feed: missing active flag,high,resolved,Operations,52
+DQ00135,2026-02-14,Intake feed: invalid status,medium,resolved,Data engineering,36
+DQ00136,2026-06-04,Outcome feed: duplicate member month,medium,resolved,Data engineering,19
+DQ00137,2026-03-13,Refresh metadata: missing completion timestamp,low,open,Operations,21
+DQ00138,2026-06-15,Outcome feed: missing active flag,high,resolved,Data engineering,17
+DQ00139,2026-06-11,Enrollment feed: missing employer segment,high,open,Analytics,14
+DQ00140,2026-03-08,Enrollment feed: missing employer segment,high,open,Analytics,117
+DQ00141,2026-03-17,Intake feed: invalid status,medium,resolved,Data engineering,114
+DQ00142,2026-04-23,Enrollment feed: missing employer segment,high,open,Operations,47
+DQ00143,2026-02-10,Refresh metadata: missing completion timestamp,low,resolved,Analytics,12
+DQ00144,2026-04-08,Outcome feed: missing active flag,high,resolved,Data engineering,116
+DQ00145,2026-03-11,Enrollment feed: missing employer segment,high,resolved,Operations,31
+DQ00146,2026-02-13,Refresh metadata: missing completion timestamp,low,resolved,Operations,100
+DQ00147,2026-01-18,Enrollment feed: missing employer segment,high,open,Data engineering,71
+DQ00148,2026-01-18,Outcome feed: missing active flag,high,open,Operations,78
+DQ00149,2026-01-07,Outcome feed: missing active flag,high,open,Data engineering,8
+DQ00150,2026-04-01,Intake feed: invalid status,medium,open,Operations,85
+DQ00151,2026-01-14,Outcome feed: duplicate member month,medium,open,Analytics,118
+DQ00152,2026-04-09,Outcome feed: duplicate member month,medium,open,Analytics,15
+DQ00153,2026-04-16,Outcome feed: duplicate member month,medium,resolved,Data engineering,88
+DQ00154,2026-01-05,Enrollment feed: missing employer segment,high,open,Analytics,62
+DQ00155,2026-02-20,Outcome feed: duplicate member month,medium,open,Data engineering,61
+DQ00156,2026-01-02,Outcome feed: missing active flag,high,resolved,Data engineering,19
+DQ00157,2026-02-03,Outcome feed: missing active flag,high,open,Data engineering,29
+DQ00158,2026-03-06,Enrollment feed: missing employer segment,high,open,Analytics,118
+DQ00159,2026-04-15,Enrollment feed: missing employer segment,high,resolved,Data engineering,50
+DQ00160,2026-03-04,Enrollment feed: missing employer segment,high,resolved,Analytics,12
+DQ00161,2026-02-02,Outcome feed: missing active flag,high,resolved,Data engineering,123
+DQ00162,2026-01-23,Outcome feed: missing active flag,high,open,Data engineering,72
+DQ00163,2026-01-17,Outcome feed: missing active flag,high,open,Operations,89
+DQ00164,2026-02-08,Enrollment feed: missing employer segment,high,resolved,Operations,50
+DQ00165,2026-03-09,Intake feed: invalid status,medium,resolved,Operations,29
+DQ00166,2026-05-13,Enrollment feed: missing employer segment,high,open,Data engineering,122
+DQ00167,2026-03-31,Outcome feed: missing active flag,high,resolved,Analytics,66
+DQ00168,2026-03-02,Intake feed: invalid status,medium,open,Data engineering,108
+DQ00169,2026-02-21,Enrollment feed: missing employer segment,high,open,Operations,111
+DQ00170,2026-01-08,Outcome feed: missing active flag,high,open,Operations,92
+DQ00171,2026-04-28,Outcome feed: missing active flag,high,open,Data engineering,13
+DQ00172,2026-05-15,Enrollment feed: missing employer segment,high,open,Operations,103
+DQ00173,2026-01-10,Outcome feed: missing active flag,high,open,Operations,105
+DQ00174,2026-02-19,Outcome feed: duplicate member month,medium,resolved,Data engineering,32
+DQ00175,2026-06-10,Outcome feed: missing active flag,high,resolved,Data engineering,117
+DQ00176,2026-01-05,Refresh metadata: missing completion timestamp,low,resolved,Data engineering,117
+DQ00177,2026-05-11,Enrollment feed: missing employer segment,high,resolved,Data engineering,111
+DQ00178,2026-03-26,Intake feed: invalid status,medium,open,Analytics,109
+DQ00179,2026-04-12,Enrollment feed: missing employer segment,high,resolved,Operations,90
+DQ00180,2026-02-21,Enrollment feed: missing employer segment,high,resolved,Operations,98
+DQ00181,2026-04-24,Intake feed: invalid status,medium,resolved,Data engineering,101
+DQ00182,2026-03-03,Outcome feed: missing active flag,high,resolved,Operations,92
+DQ00183,2026-04-21,Outcome feed: duplicate member month,medium,resolved,Operations,53
+DQ00184,2026-05-03,Enrollment feed: missing employer segment,high,open,Operations,84
+DQ00185,2026-04-24,Refresh metadata: missing completion timestamp,low,open,Operations,29
+DQ00186,2026-05-25,Enrollment feed: missing employer segment,high,resolved,Analytics,119
+DQ00187,2026-03-22,Intake feed: invalid status,medium,resolved,Analytics,103
+DQ00188,2026-03-14,Intake feed: invalid status,medium,open,Data engineering,41
+DQ00189,2026-04-30,Outcome feed: duplicate member month,medium,open,Analytics,82
+DQ00190,2026-01-23,Intake feed: invalid status,medium,resolved,Analytics,45
+DQ00191,2026-01-26,Intake feed: invalid status,medium,open,Operations,73
+DQ00192,2026-03-17,Outcome feed: missing active flag,high,resolved,Data engineering,116
+DQ00193,2026-06-05,Refresh metadata: missing completion timestamp,low,resolved,Operations,41
+DQ00194,2026-06-09,Outcome feed: missing active flag,high,open,Data engineering,95
+DQ00195,2026-04-16,Enrollment feed: missing employer segment,high,open,Analytics,25
+DQ00196,2026-03-03,Outcome feed: missing active flag,high,resolved,Analytics,83
+DQ00197,2026-06-11,Outcome feed: missing active flag,high,resolved,Analytics,93
+DQ00198,2026-02-19,Outcome feed: missing active flag,high,open,Operations,34
+DQ00199,2026-05-19,Intake feed: invalid status,medium,resolved,Data engineering,67
+DQ00200,2026-06-14,Intake feed: invalid status,medium,open,Data engineering,86
+DQ00201,2026-02-09,Enrollment feed: missing employer segment,high,resolved,Analytics,69
+DQ00202,2026-05-23,Outcome feed: missing active flag,high,open,Analytics,45
+DQ00203,2026-05-02,Outcome feed: duplicate member month,medium,resolved,Analytics,39
+DQ00204,2026-02-03,Outcome feed: missing active flag,high,open,Analytics,98
+DQ00205,2026-03-17,Outcome feed: missing active flag,high,resolved,Operations,13
+DQ00206,2026-05-09,Refresh metadata: missing completion timestamp,low,resolved,Operations,129
+DQ00207,2026-01-01,Enrollment feed: missing employer segment,high,resolved,Operations,71
+DQ00208,2026-01-10,Outcome feed: missing active flag,high,open,Analytics,20
+DQ00209,2026-06-20,Refresh metadata: missing completion timestamp,low,resolved,Operations,30
+DQ00210,2026-03-31,Refresh metadata: missing completion timestamp,low,resolved,Analytics,31
+DQ00211,2026-06-24,Enrollment feed: missing employer segment,high,open,Operations,78
+DQ00212,2026-03-18,Outcome feed: duplicate member month,medium,resolved,Data engineering,58
+DQ00213,2026-04-17,Enrollment feed: missing employer segment,high,resolved,Operations,10
+DQ00214,2026-01-03,Outcome feed: missing active flag,high,open,Operations,71
+DQ00215,2026-01-02,Enrollment feed: missing employer segment,high,resolved,Operations,102
+DQ00216,2026-01-17,Enrollment feed: missing employer segment,high,open,Analytics,52
+DQ00217,2026-06-28,Intake feed: invalid status,medium,open,Analytics,104
+DQ00218,2026-01-16,Outcome feed: missing active flag,high,open,Analytics,97
+DQ00219,2026-04-18,Intake feed: invalid status,medium,resolved,Data engineering,32
+DQ00220,2026-01-08,Outcome feed: missing active flag,high,resolved,Operations,25
+DQ00221,2026-04-29,Enrollment feed: missing employer segment,high,open,Data engineering,82
+DQ00222,2026-02-13,Enrollment feed: missing employer segment,high,open,Operations,9
+DQ00223,2026-05-15,Enrollment feed: missing employer segment,high,open,Analytics,88
+DQ00224,2026-01-08,Enrollment feed: missing employer segment,high,resolved,Data engineering,82
+DQ00225,2026-02-11,Enrollment feed: missing employer segment,high,open,Data engineering,106
+DQ00226,2026-03-19,Outcome feed: duplicate member month,medium,open,Data engineering,16
+DQ00227,2026-04-27,Enrollment feed: missing employer segment,high,open,Analytics,107
+DQ00228,2026-04-30,Outcome feed: missing active flag,high,open,Data engineering,42
+DQ00229,2026-03-18,Enrollment feed: missing employer segment,high,resolved,Operations,76
+DQ00230,2026-01-22,Enrollment feed: missing employer segment,high,open,Operations,35
+DQ00231,2026-05-20,Intake feed: invalid status,medium,resolved,Operations,26
+DQ00232,2026-05-25,Enrollment feed: missing employer segment,high,resolved,Operations,65
+DQ00233,2026-03-18,Enrollment feed: missing employer segment,high,open,Data engineering,77
+DQ00234,2026-02-04,Enrollment feed: missing employer segment,high,resolved,Data engineering,62
+DQ00235,2026-06-02,Intake feed: invalid status,medium,resolved,Analytics,68
+DQ00236,2026-04-09,Intake feed: invalid status,medium,open,Data engineering,34
+DQ00237,2026-03-27,Intake feed: invalid status,medium,open,Analytics,99
+DQ00238,2026-03-30,Enrollment feed: missing employer segment,high,open,Data engineering,66
+DQ00239,2026-03-01,Outcome feed: duplicate member month,medium,open,Data engineering,13
+DQ00240,2026-02-03,Outcome feed: duplicate member month,medium,resolved,Analytics,37
+DQ00241,2026-02-19,Outcome feed: missing active flag,high,open,Operations,46
+DQ00242,2026-01-11,Enrollment feed: missing employer segment,high,resolved,Analytics,14
+DQ00243,2026-05-20,Enrollment feed: missing employer segment,high,resolved,Analytics,112
+DQ00244,2026-04-20,Enrollment feed: missing employer segment,high,open,Data engineering,81
+DQ00245,2026-02-15,Enrollment feed: missing employer segment,high,resolved,Data engineering,24
+DQ00246,2026-06-10,Enrollment feed: missing employer segment,high,open,Data engineering,58
+DQ00247,2026-03-18,Enrollment feed: missing employer segment,high,open,Analytics,85
+DQ00248,2026-02-09,Outcome feed: missing active flag,high,resolved,Operations,37
+DQ00249,2026-03-15,Enrollment feed: missing employer segment,high,resolved,Analytics,104
+DQ00250,2026-03-21,Outcome feed: duplicate member month,medium,resolved,Operations,43
+DQ00251,2026-04-26,Intake feed: invalid status,medium,resolved,Data engineering,107
+DQ00252,2026-04-14,Intake feed: invalid status,medium,resolved,Analytics,18
+DQ00253,2026-06-11,Intake feed: invalid status,medium,open,Data engineering,119
+DQ00254,2026-05-27,Intake feed: invalid status,medium,resolved,Data engineering,80
+DQ00255,2026-04-01,Enrollment feed: missing employer segment,high,resolved,Data engineering,25
+DQ00256,2026-02-25,Outcome feed: missing active flag,high,resolved,Data engineering,106
+DQ00257,2026-06-12,Intake feed: invalid status,medium,resolved,Data engineering,39
+DQ00258,2026-03-13,Intake feed: invalid status,medium,resolved,Data engineering,83
+DQ00259,2026-03-12,Refresh metadata: missing completion timestamp,low,open,Data engineering,91
+DQ00260,2026-01-01,Outcome feed: duplicate member month,medium,resolved,Analytics,80
+DQ00261,2026-04-06,Enrollment feed: missing employer segment,high,open,Analytics,106
+DQ00262,2026-04-16,Intake feed: invalid status,medium,open,Analytics,38
+DQ00263,2026-03-12,Enrollment feed: missing employer segment,high,open,Analytics,26
+DQ00264,2026-05-09,Outcome feed: missing active flag,high,resolved,Operations,27
+DQ00265,2026-05-25,Enrollment feed: missing employer segment,high,open,Analytics,15
+DQ00266,2026-05-27,Intake feed: invalid status,medium,open,Data engineering,107
+DQ00267,2026-02-09,Enrollment feed: missing employer segment,high,resolved,Operations,88
+DQ00268,2026-03-20,Refresh metadata: missing completion timestamp,low,resolved,Analytics,11
+DQ00269,2026-03-26,Enrollment feed: missing employer segment,high,open,Analytics,69
+DQ00270,2026-02-10,Refresh metadata: missing completion timestamp,low,resolved,Operations,76
+DQ00271,2026-03-16,Outcome feed: missing active flag,high,open,Operations,48
+DQ00272,2026-02-04,Outcome feed: missing active flag,high,resolved,Data engineering,24
+DQ00273,2026-04-10,Intake feed: invalid status,medium,resolved,Data engineering,113
+DQ00274,2026-06-19,Enrollment feed: missing employer segment,high,resolved,Analytics,116
+DQ00275,2026-06-07,Intake feed: invalid status,medium,resolved,Data engineering,122
+DQ00276,2026-05-12,Intake feed: invalid status,medium,resolved,Operations,110
+DQ00277,2026-01-04,Intake feed: invalid status,medium,resolved,Operations,109
+DQ00278,2026-02-11,Enrollment feed: missing employer segment,high,open,Data engineering,14
+DQ00279,2026-03-14,Intake feed: invalid status,medium,resolved,Data engineering,116
+DQ00280,2026-03-08,Intake feed: invalid status,medium,open,Data engineering,125
+DQ00281,2026-02-08,Enrollment feed: missing employer segment,high,resolved,Analytics,63
+DQ00282,2026-04-05,Outcome feed: duplicate member month,medium,resolved,Analytics,17
+DQ00283,2026-01-09,Outcome feed: duplicate member month,medium,resolved,Analytics,94
+DQ00284,2026-04-29,Outcome feed: missing active flag,high,open,Data engineering,120
+DQ00285,2026-01-04,Intake feed: invalid status,medium,resolved,Analytics,94
+DQ00286,2026-05-20,Outcome feed: missing active flag,high,resolved,Operations,123
+DQ00287,2026-04-06,Outcome feed: missing active flag,high,open,Data engineering,125
+DQ00288,2026-01-29,Outcome feed: duplicate member month,medium,resolved,Analytics,115
+DQ00289,2026-04-05,Intake feed: invalid status,medium,resolved,Analytics,54
+DQ00290,2026-02-26,Enrollment feed: missing employer segment,high,resolved,Analytics,107
+DQ00291,2026-06-12,Enrollment feed: missing employer segment,high,resolved,Data engineering,112
+DQ00292,2026-05-19,Outcome feed: missing active flag,high,resolved,Analytics,99
+DQ00293,2026-04-05,Outcome feed: missing active flag,high,open,Analytics,92
+DQ00294,2026-01-25,Outcome feed: missing active flag,high,resolved,Analytics,68
+DQ00295,2026-04-25,Outcome feed: missing active flag,high,open,Operations,8
+DQ00296,2026-03-06,Enrollment feed: missing employer segment,high,resolved,Operations,123
+DQ00297,2026-06-15,Enrollment feed: missing employer segment,high,open,Data engineering,120
+DQ00298,2026-01-29,Refresh metadata: missing completion timestamp,low,resolved,Data engineering,125
+DQ00299,2026-04-08,Refresh metadata: missing completion timestamp,low,resolved,Analytics,57
+DQ00300,2026-05-22,Outcome feed: duplicate member month,medium,open,Operations,50
+DQ00301,2026-02-04,Intake feed: invalid status,medium,open,Data engineering,31
+DQ00302,2026-03-04,Outcome feed: missing active flag,high,resolved,Data engineering,24
+DQ00303,2026-03-16,Intake feed: invalid status,medium,open,Operations,122
+DQ00304,2026-05-21,Enrollment feed: missing employer segment,high,open,Data engineering,125
+DQ00305,2026-01-28,Outcome feed: duplicate member month,medium,resolved,Data engineering,115
+DQ00306,2026-02-08,Intake feed: invalid status,medium,resolved,Data engineering,82
+DQ00307,2026-01-11,Intake feed: invalid status,medium,resolved,Data engineering,105
+DQ00308,2026-04-23,Outcome feed: missing active flag,high,resolved,Analytics,17
+DQ00309,2026-01-19,Enrollment feed: missing employer segment,high,resolved,Data engineering,48
+DQ00310,2026-04-05,Intake feed: invalid status,medium,open,Operations,94
+DQ00311,2026-01-15,Outcome feed: missing active flag,high,open,Analytics,9
+DQ00312,2026-05-26,Outcome feed: duplicate member month,medium,resolved,Operations,72
+DQ00313,2026-05-19,Intake feed: invalid status,medium,resolved,Operations,55
+DQ00314,2026-01-15,Outcome feed: missing active flag,high,resolved,Operations,38
+DQ00315,2026-01-29,Enrollment feed: missing employer segment,high,resolved,Operations,39
+DQ00316,2026-05-06,Outcome feed: duplicate member month,medium,resolved,Analytics,120
+DQ00317,2026-01-07,Outcome feed: missing active flag,high,open,Analytics,32
+DQ00318,2026-03-26,Refresh metadata: missing completion timestamp,low,resolved,Data engineering,67
+DQ00319,2026-04-10,Intake feed: invalid status,medium,resolved,Operations,12
+DQ00320,2026-02-07,Enrollment feed: missing employer segment,high,resolved,Data engineering,16
+DQ00321,2026-02-04,Outcome feed: duplicate member month,medium,resolved,Operations,110
+DQ00322,2026-04-29,Refresh metadata: missing completion timestamp,low,resolved,Analytics,49
+DQ00323,2026-04-12,Outcome feed: missing active flag,high,resolved,Data engineering,83
+DQ00324,2026-06-19,Refresh metadata: missing completion timestamp,low,resolved,Analytics,112
+DQ00325,2026-04-29,Outcome feed: missing active flag,high,open,Data engineering,115
+DQ00326,2026-05-10,Outcome feed: missing active flag,high,resolved,Operations,90
+DQ00327,2026-06-25,Intake feed: invalid status,medium,resolved,Data engineering,40
+DQ00328,2026-01-19,Enrollment feed: missing employer segment,high,resolved,Data engineering,41
+DQ00329,2026-03-20,Outcome feed: duplicate member month,medium,resolved,Analytics,118
+DQ00330,2026-03-03,Enrollment feed: missing employer segment,high,open,Operations,29
+DQ00331,2026-01-31,Enrollment feed: missing employer segment,high,open,Operations,101
+DQ00332,2026-04-05,Outcome feed: duplicate member month,medium,resolved,Data engineering,8
+DQ00333,2026-02-11,Enrollment feed: missing employer segment,high,open,Operations,125
+DQ00334,2026-05-09,Enrollment feed: missing employer segment,high,resolved,Operations,119
+DQ00335,2026-06-19,Intake feed: invalid status,medium,open,Analytics,122
+DQ00336,2026-02-02,Outcome feed: duplicate member month,medium,resolved,Analytics,46
+DQ00337,2026-06-09,Intake feed: invalid status,medium,resolved,Operations,9
+DQ00338,2026-01-27,Outcome feed: missing active flag,high,resolved,Operations,67
+DQ00339,2026-01-08,Enrollment feed: missing employer segment,high,resolved,Data engineering,88
+DQ00340,2026-02-23,Intake feed: invalid status,medium,resolved,Operations,106
+DQ00341,2026-01-22,Outcome feed: duplicate member month,medium,resolved,Data engineering,53
+DQ00342,2026-01-16,Enrollment feed: missing employer segment,high,resolved,Data engineering,35
+DQ00343,2026-05-05,Refresh metadata: missing completion timestamp,low,resolved,Data engineering,15
+DQ00344,2026-06-12,Outcome feed: missing active flag,high,open,Operations,80
+DQ00345,2026-03-27,Intake feed: invalid status,medium,resolved,Data engineering,20
+DQ00346,2026-02-11,Intake feed: invalid status,medium,open,Operations,40
+DQ00347,2026-04-04,Enrollment feed: missing employer segment,high,open,Data engineering,112
+DQ00348,2026-05-21,Outcome feed: duplicate member month,medium,resolved,Data engineering,105
+DQ00349,2026-04-30,Refresh metadata: missing completion timestamp,low,resolved,Operations,60
+DQ00350,2026-02-04,Enrollment feed: missing employer segment,high,resolved,Analytics,104
+DQ00351,2026-02-07,Enrollment feed: missing employer segment,high,resolved,Analytics,30
+DQ00352,2026-01-22,Outcome feed: duplicate member month,medium,resolved,Data engineering,12
+DQ00353,2026-06-21,Intake feed: invalid status,medium,resolved,Data engineering,70
+DQ00354,2026-01-01,Outcome feed: duplicate member month,medium,resolved,Data engineering,40
+DQ00355,2026-05-02,Outcome feed: missing active flag,high,open,Analytics,65
+DQ00356,2026-06-12,Outcome feed: missing active flag,high,resolved,Analytics,105
+DQ00357,2026-01-28,Enrollment feed: missing employer segment,high,resolved,Operations,30
+DQ00358,2026-02-20,Refresh metadata: missing completion timestamp,low,resolved,Operations,102
+DQ00359,2026-01-30,Refresh metadata: missing completion timestamp,low,open,Data engineering,28
+DQ00360,2026-02-26,Enrollment feed: missing employer segment,high,open,Data engineering,84
+DQ00361,2026-04-03,Enrollment feed: missing employer segment,high,resolved,Data engineering,94
+DQ00362,2026-03-24,Intake feed: invalid status,medium,resolved,Analytics,123
+DQ00363,2026-06-04,Enrollment feed: missing employer segment,high,open,Analytics,100
+DQ00364,2026-02-21,Refresh metadata: missing completion timestamp,low,resolved,Data engineering,74
+DQ00365,2026-05-22,Outcome feed: duplicate member month,medium,resolved,Data engineering,72
+DQ00366,2026-05-03,Intake feed: invalid status,medium,resolved,Data engineering,121
+DQ00367,2026-04-02,Outcome feed: duplicate member month,medium,resolved,Data engineering,94
+DQ00368,2026-03-18,Outcome feed: duplicate member month,medium,open,Analytics,88
+DQ00369,2026-05-14,Intake feed: invalid status,medium,open,Analytics,57
+DQ00370,2026-04-24,Intake feed: invalid status,medium,resolved,Data engineering,12
+DQ00371,2026-01-23,Outcome feed: missing active flag,high,open,Data engineering,120
+DQ00372,2026-05-22,Outcome feed: missing active flag,high,open,Analytics,104
+DQ00373,2026-03-08,Intake feed: invalid status,medium,open,Operations,99
+DQ00374,2026-02-28,Intake feed: invalid status,medium,resolved,Data engineering,88
+DQ00375,2026-05-06,Outcome feed: missing active flag,high,resolved,Analytics,125
+DQ00376,2026-05-31,Refresh metadata: missing completion timestamp,low,resolved,Data engineering,99
+DQ00377,2026-04-22,Outcome feed: duplicate member month,medium,resolved,Operations,9
+DQ00378,2026-05-20,Enrollment feed: missing employer segment,high,open,Analytics,13
+DQ00379,2026-04-29,Outcome feed: duplicate member month,medium,open,Analytics,125
+DQ00380,2026-05-27,Outcome feed: missing active flag,high,open,Analytics,106
+DQ00381,2026-03-04,Enrollment feed: missing employer segment,high,open,Data engineering,59
+DQ00382,2026-01-29,Enrollment feed: missing employer segment,high,resolved,Analytics,46
+DQ00383,2026-05-28,Enrollment feed: missing employer segment,high,open,Data engineering,38
+DQ00384,2026-01-03,Outcome feed: missing active flag,high,open,Analytics,116
+DQ00385,2026-05-09,Enrollment feed: missing employer segment,high,resolved,Operations,128
+DQ00386,2026-01-19,Intake feed: invalid status,medium,resolved,Analytics,44
+DQ00387,2026-01-25,Refresh metadata: missing completion timestamp,low,resolved,Operations,105
+DQ00388,2026-01-07,Intake feed: invalid status,medium,resolved,Data engineering,14
+DQ00389,2026-01-22,Outcome feed: duplicate member month,medium,resolved,Operations,49
+DQ00390,2026-01-17,Enrollment feed: missing employer segment,high,resolved,Operations,93
+DQ00391,2026-06-23,Intake feed: invalid status,medium,resolved,Operations,93
+DQ00392,2026-04-17,Enrollment feed: missing employer segment,high,resolved,Analytics,86
+DQ00393,2026-04-30,Enrollment feed: missing employer segment,high,resolved,Data engineering,120
+DQ00394,2026-03-28,Outcome feed: duplicate member month,medium,resolved,Data engineering,36
+DQ00395,2026-03-20,Enrollment feed: missing employer segment,high,open,Analytics,13
+DQ00396,2026-01-15,Enrollment feed: missing employer segment,high,open,Data engineering,64
+DQ00397,2026-03-13,Outcome feed: missing active flag,high,open,Operations,39
+DQ00398,2026-01-02,Outcome feed: duplicate member month,medium,open,Analytics,110
+DQ00399,2026-05-27,Enrollment feed: missing employer segment,high,resolved,Operations,73
+DQ00400,2026-03-21,Outcome feed: duplicate member month,medium,resolved,Operations,83
+DQ00401,2026-05-22,Enrollment feed: missing employer segment,high,resolved,Operations,34
+DQ00402,2026-03-25,Enrollment feed: missing employer segment,high,resolved,Analytics,76
+DQ00403,2026-04-09,Outcome feed: missing active flag,high,open,Data engineering,19
+DQ00404,2026-04-28,Enrollment feed: missing employer segment,high,resolved,Analytics,76
+DQ00405,2026-01-27,Outcome feed: missing active flag,high,open,Analytics,80
+DQ00406,2026-02-04,Intake feed: invalid status,medium,resolved,Operations,84
+DQ00407,2026-04-20,Enrollment feed: missing employer segment,high,open,Analytics,41
+DQ00408,2026-01-09,Refresh metadata: missing completion timestamp,low,resolved,Operations,82
+DQ00409,2026-04-08,Outcome feed: missing active flag,high,resolved,Operations,116
+DQ00410,2026-03-13,Intake feed: invalid status,medium,resolved,Analytics,85
+DQ00411,2026-01-27,Outcome feed: missing active flag,high,open,Operations,86
+DQ00412,2026-06-22,Outcome feed: missing active flag,high,resolved,Analytics,32
+DQ00413,2026-05-09,Intake feed: invalid status,medium,open,Data engineering,23
+DQ00414,2026-06-11,Outcome feed: duplicate member month,medium,resolved,Operations,36
+DQ00415,2026-05-07,Enrollment feed: missing employer segment,high,open,Data engineering,19
+DQ00416,2026-04-17,Intake feed: invalid status,medium,resolved,Operations,54
+DQ00417,2026-06-23,Outcome feed: missing active flag,high,resolved,Data engineering,54
+DQ00418,2026-06-29,Refresh metadata: missing completion timestamp,low,resolved,Data engineering,46
+DQ00419,2026-02-07,Refresh metadata: missing completion timestamp,low,resolved,Analytics,102
+DQ00420,2026-05-22,Outcome feed: missing active flag,high,open,Data engineering,74

@@ -1,0 +1,6 @@
+rule_name,open_exceptions,estimated_rows_affected,max_severity,priority_score
+Enrollment feed: missing employer segment,62,4213,3,354.5
+Outcome feed: missing active flag,51,3369,3,287.8
+Intake feed: invalid status,26,2213,2,140.5
+Outcome feed: duplicate member month,16,1041,2,73.6
+Refresh metadata: missing completion timestamp,6,366,1,20.6

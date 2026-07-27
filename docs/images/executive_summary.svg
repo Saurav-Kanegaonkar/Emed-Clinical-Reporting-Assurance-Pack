@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="620" viewBox="0 0 1080 620">
+<rect width="100%" height="100%" fill="#f8fafc"/>
+<text x="90" y="62" font-family="Arial" font-weight="700" font-size="30" fill="#102a43">Clinical reporting assurance snapshot</text>
+<text x="90" y="94" font-family="Arial" font-size="16" fill="#486581">Synthetic operational data · final-month values or current-state measures</text>
+<line x1="90" y1="500" x2="1010" y2="500" stroke="#bcccdc" stroke-width="2"/>
+<rect x="90" y="302" width="155" height="198" rx="8" fill="#168aad"/>
+<text x="167" y="290" text-anchor="middle" font-family="Arial" font-weight="700" font-size="18" fill="#102a43">93.9</text>
+<text x="167" y="530" text-anchor="middle" font-family="Arial" font-size="13" fill="#486581">Intake completion</text>
+<rect x="279" y="350" width="155" height="150" rx="8" fill="#168aad"/>
+<text x="356" y="338" text-anchor="middle" font-family="Arial" font-weight="700" font-size="18" fill="#102a43">70.8</text>
+<text x="356" y="530" text-anchor="middle" font-family="Arial" font-size="13" fill="#486581">Active rate</text>
+<rect x="468" y="350" width="155" height="150" rx="8" fill="#168aad"/>
+<text x="545" y="338" text-anchor="middle" font-family="Arial" font-weight="700" font-size="18" fill="#102a43">70.8</text>
+<text x="545" y="530" text-anchor="middle" font-family="Arial" font-size="13" fill="#486581">6-mo persistence</text>
+<rect x="656" y="336" width="155" height="164" rx="8" fill="#168aad"/>
+<text x="734" y="324" text-anchor="middle" font-family="Arial" font-weight="700" font-size="18" fill="#102a43">77.8</text>
+<text x="734" y="530" text-anchor="middle" font-family="Arial" font-size="13" fill="#486581">Report SLA</text>
+<rect x="845" y="160" width="155" height="340" rx="8" fill="#168aad"/>
+<text x="923" y="148" text-anchor="middle" font-family="Arial" font-weight="700" font-size="18" fill="#102a43">161.0</text>
+<text x="923" y="530" text-anchor="middle" font-family="Arial" font-size="13" fill="#486581">Open exceptions</text>
+</svg>
